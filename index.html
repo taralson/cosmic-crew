@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosmic Crew Task Trainer</title>
+<meta name="claude:search" content="A space-station practice game with 22 mini-games: 18 crew tasks like fixing wires, swiping an ID card, shooting asteroids and charting a course, plus 4 timed sabotages to fix before the saboteurs win, and a character maker for designing your own saboteur. Dark metal panels, neon glow and synthesized sound effects. A kid-friendly social-deduction style task trainer.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+<header id="topbar">
+  <button id="logo" class="logo" title="Back to menu">
+    <span class="logo-mark" aria-hidden="true"></span>
+    <span class="logo-text">Cosmic Crew</span>
+  </button>
+  <div class="top-actions">
+    <button id="muteBtn" class="chip" aria-pressed="false">🔊 Sound on</button>
+  </div>
+</header>
+<main id="main"><p class="loading">Loading the ship…</p></main>
+
+<script src="js/core.js"></script>
+<script src="js/tasks-a.js"></script>
+<script src="js/tasks-b.js"></script>
+<script src="js/sabotages.js"></script>
+<script src="js/creator.js"></script>
+<script>Game.boot();</script>
+</body>
+</html>
